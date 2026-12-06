@@ -1,0 +1,210 @@
+{
+  "artist": [
+    "Passionnée d’Art depuis toujours, et après avoir pris des cours de dessin, peinture, en parallèle avec mes activités professionnelles.",
+    "C’est tout naturellement que je décide de vivre ma passion, mon rêve, celui de créer mes propres œuvres."
+  ],
+  "works": [
+    {
+      "slug": "fenetre",
+      "title": "Fenêtre",
+      "description": [
+        "Fenêtre fermée"
+      ],
+      "images": [
+        "fenetre-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/fenetre/"
+    },
+    {
+      "slug": "leau",
+      "title": "L’eau…",
+      "description": [
+        "Techniques mixtes sur toile"
+      ],
+      "images": [
+        "leau-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/leau/"
+    },
+    {
+      "slug": "paysage-breton",
+      "title": "Paysage Breton",
+      "description": [
+        "Peinture à l’huile, réalisée au couteau – format 55×33"
+      ],
+      "images": [
+        "paysage-breton-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/paysage-breton/"
+    },
+    {
+      "slug": "entre-fleurs-et-tissus",
+      "title": "Entre fleurs et tissus",
+      "description": [
+        "Peinture à l’huile sur toile – Format 3D-20x20cm – en vente à 100€"
+      ],
+      "images": [
+        "entre-fleurs-et-tissus-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/entre-fleurs-et-tissus/"
+    },
+    {
+      "slug": "clair-de-lune",
+      "title": "Clair de Lune",
+      "description": [
+        "Peinture à l’huile sur toile – format 40x120cm"
+      ],
+      "images": [
+        "clair-de-lune-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/clair-de-lune/"
+    },
+    {
+      "slug": "petites-chaussures",
+      "title": "Petites chaussures",
+      "description": [
+        "Petites chaussures pour vos cadeaux d’anniversaire ou autre…."
+      ],
+      "images": [
+        "petites-chaussures-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/petites-chaussures/"
+    },
+    {
+      "slug": "149-2",
+      "title": "Le bouquet d’Arums",
+      "description": [
+        "Peinture à l’huile brosse et couteau, sur toile de lin – format 20x20cm – prix 100€"
+      ],
+      "images": [
+        "149-2-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/149-2/"
+    },
+    {
+      "slug": "443-2",
+      "title": "Les fleurs",
+      "description": [
+        "Peinture à l’huile sur toile de lin – Ft 60x60cm"
+      ],
+      "images": [
+        "443-2-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/443-2/"
+    },
+    {
+      "slug": "a-propos-nature-morte-aux-figues-2",
+      "title": "Nature morte aux figues",
+      "description": [
+        "Peinture à l’huile peint au couteau"
+      ],
+      "images": [
+        "a-propos-nature-morte-aux-figues-2-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/a-propos/nature-morte-aux-figues-2/"
+    },
+    {
+      "slug": "abstraction",
+      "title": "Abstraction",
+      "description": [
+        "Peinture à l’huile et techniques mixtes sur toile de lin – format 54x81cm"
+      ],
+      "images": [
+        "abstraction-1.jpg",
+        "abstraction-2.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/abstraction/"
+    },
+    {
+      "slug": "abstrait",
+      "title": "Le lac enchanté",
+      "description": [
+        "Pastel Sec et encre de chine (d’après une photo de Nils-Udo)- format 40x50cm"
+      ],
+      "images": [
+        "abstrait-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/abstrait/"
+    },
+    {
+      "slug": "bouquet",
+      "title": "Bouquet",
+      "description": [
+        "Bouquet de fleurs peint à l’huile au couteau – format 10x30cm",
+        "Mis en vente : 100€"
+      ],
+      "images": [
+        "bouquet-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/bouquet/"
+    },
+    {
+      "slug": "defile-de-mode",
+      "title": "Défilé de Mode",
+      "description": [
+        "Peinture à l’huile – peint au couteau – Format 25x30cm"
+      ],
+      "images": [
+        "defile-de-mode-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/defile-de-mode/"
+    },
+    {
+      "slug": "femme-nue",
+      "title": "Femme Nue",
+      "description": [
+        "Peinture à l’huile sur toile de Lin",
+        "Format 46x55cm"
+      ],
+      "images": [
+        "femme-nue-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/femme-nue/"
+    },
+    {
+      "slug": "jonque",
+      "title": "Jonque dans la baie d’Along",
+      "description": [
+        "Peinture à l’huile sur toile de lin – format 61×38 cm"
+      ],
+      "images": [
+        "jonque-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/jonque/"
+    },
+    {
+      "slug": "les-instruments-de-musique",
+      "title": "Les Instruments de musique",
+      "description": [
+        "Peinture à l’huile sur toile de lin – format 50x61cm"
+      ],
+      "images": [
+        "les-instruments-de-musique-1.jpg",
+        "les-instruments-de-musique-2.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/les-instruments-de-musique/"
+    },
+    {
+      "slug": "les-rochers-volcaniques-de-madere",
+      "title": "Les Rochers volcaniques de Madère",
+      "description": [
+        "Techniques mixtes – format 41x24cm"
+      ],
+      "images": [
+        "les-rochers-volcaniques-de-madere-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/les-rochers-volcaniques-de-madere/"
+    },
+    {
+      "slug": "les-toits-de-paris",
+      "title": "Les toits de Paris",
+      "description": [
+        "Peinture à l’huile, réalisée au couteau – format 60x20cm"
+      ],
+      "images": [
+        "les-toits-de-paris-1.jpg"
+      ],
+      "source": "https://aljoce.wordpress.com/les-toits-de-paris/"
+    }
+  ]
+}
