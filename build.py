@@ -123,7 +123,6 @@ for work in works:
       <h1>{title}</h1>
       {paragraphs(work["description"])}
       {price}
-      <a class="source" href="{escape(work["source"], quote=True)}">Voir la fiche d’origine</a>
     </div>
     <div class="detail-images">{photos}</div>
   </div>
