@@ -83,25 +83,27 @@ home = f"""
   <h2>L’artiste</h2>
   <div>{paragraphs(data["artist"])}</div>
 </section>
-<section id="contact" class="wrap detail" aria-labelledby="titre-contact">
-  <h2 id="titre-contact">Contact</h2>
-  <p>Une question sur les œuvres d’Aljoce ? Écrivez-nous.</p>
-  <form class="contact-form" action="https://formspree.io/f/xnppzkpk" method="POST" aria-describedby="form-info">
-    <div>
-      <label for="name">Votre nom</label>
-      <input id="name" name="name" type="text" autocomplete="name" maxlength="120" required>
-    </div>
-    <div>
-      <label for="email">Votre adresse e-mail</label>
-      <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
-    </div>
-    <div>
-      <label for="message">Votre message</label>
-      <textarea id="message" name="message" rows="7" maxlength="10000" required></textarea>
-    </div>
-    <p id="form-info">Votre nom, votre adresse e-mail et votre message seront transmis via Formspree afin que nous puissions vous répondre. Après l’envoi, Formspree affichera une page de confirmation.</p>
-    <button class="button" type="submit">Envoyer le message</button>
-  </form>
+<section id="contact" aria-labelledby="titre-contact">
+  <div class="wrap detail">
+    <h2 id="titre-contact">Contact</h2>
+    <p>Une question sur les œuvres d’Aljoce ? Écrivez-nous.</p>
+    <form class="contact-form" action="https://formspree.io/f/xnppzkpk" method="POST" aria-describedby="form-info">
+      <div>
+        <label for="name">Votre nom</label>
+        <input id="name" name="name" type="text" autocomplete="name" maxlength="120" required>
+      </div>
+      <div>
+        <label for="email">Votre adresse e-mail</label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+      </div>
+      <div>
+        <label for="message">Votre message</label>
+        <textarea id="message" name="message" rows="7" maxlength="10000" required></textarea>
+      </div>
+      <p id="form-info">Votre nom, votre adresse e-mail et votre message seront transmis via Formspree afin que nous puissions vous répondre. Après l’envoi, Formspree affichera une page de confirmation.</p>
+      <button class="button" type="submit">Envoyer le message</button>
+    </form>
+  </div>
 </section>"""
 (PUBLIC / "index.html").write_text(layout("Aljoce — Artiste peintre", "La galerie d’Aljoce. Découvrez ses peintures à l’huile, pastels et techniques mixtes.", "/", home))
 

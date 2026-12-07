@@ -38,7 +38,8 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 400; }
 .hero-image img { width: 100%; height: clamp(270px, 38vw, 445px); object-fit: contain; }
 figcaption { display: flex; justify-content: space-between; gap: 1rem; padding-top: .65rem; color: var(--muted); font-size: .9rem; }
 figcaption a { color: var(--ink); }
-.gallery { background: #efe7dd; padding-block: clamp(3rem, 7vw, 6rem); }
+.gallery, #contact { background: #efe7dd; }
+.gallery { padding-block: clamp(3rem, 7vw, 6rem); }
 .section-title { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: .75rem; margin-bottom: 2rem; }
 h2 { font-size: clamp(2.6rem, 6vw, 4.9rem); line-height: 1; letter-spacing: -.065em; }
 .section-title p, .note { color: var(--muted); }
