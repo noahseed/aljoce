@@ -10,6 +10,7 @@ data = json.loads((ROOT / "works.json").read_text())
 works = data["works"]
 
 def layout(title, description, path, body):
+    contact_current = ' aria-current="page"' if path == "/contact/" else ""
     return f"""<!doctype html>
 <html lang="fr">
 <head>
@@ -28,13 +29,15 @@ def layout(title, description, path, body):
     <nav aria-label="Navigation principale">
       <a href="/#galerie">Galerie</a>
       <a href="/#artiste">L’artiste</a>
+      <a href="/contact/"{contact_current}>Contact</a>
     </nav>
   </header>
   <main id="contenu">{body}</main>
   <footer class="wrap footer">
     <a class="wordmark" href="/">Aljoce<span>.</span></a>
-    <span>Œuvres © Aljoce</span>
+    <span>Œuvres © Aljoce · Site © <span data-copyright-year>2026</span> Sébastien Rondeau Cameira</span>
   </footer>
+  <script defer src="/copyright.js"></script>
 </body>
 </html>
 """
@@ -108,6 +111,13 @@ for work in works:
     folder.mkdir(parents=True, exist_ok=True)
     (folder / "index.html").write_text(layout(work["title"] + " — Aljoce", " ".join(work["description"]), path, body))
 
-urls = "".join(f"<url><loc>{DOMAIN}{path}</loc></url>" for path in ["/", *(route(work) for work in works)])
+contact = PUBLIC / "contact"
+contact.mkdir(exist_ok=True)
+contact_body = (ROOT / "contact.html").read_text()
+(contact / "index.html").write_text(
+    layout("Contact — Aljoce", "Contactez Aljoce au sujet de ses œuvres.", "/contact/", contact_body)
+)
+
+urls = "".join(f"<url><loc>{DOMAIN}{path}</loc></url>" for path in ["/", *(route(work) for work in works), "/contact/"])
 (PUBLIC / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
 (PUBLIC / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {DOMAIN}/sitemap.xml\n")
