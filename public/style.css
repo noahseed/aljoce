@@ -72,7 +72,7 @@ h2 { font-size: clamp(2.6rem, 6vw, 4.9rem); line-height: 1; letter-spacing: -.06
 }
 
 nav { flex-wrap: wrap; column-gap: clamp(.85rem, 3vw, 2.7rem); row-gap: .35rem; }
-nav a[aria-current="page"] { text-decoration: underline; }
+#contact h2 { margin-bottom: 1rem; }
 .contact-form { display: grid; gap: 1.15rem; max-width: 39rem; margin-top: 1.8rem; }
 .contact-form label { display: block; margin-bottom: .35rem; }
 .contact-form input, .contact-form textarea {
@@ -89,5 +89,5 @@ nav a[aria-current="page"] { text-decoration: underline; }
   outline: 3px solid var(--rust);
   outline-offset: 3px;
 }
-.detail-copy .contact-form #form-info { color: var(--muted); font-size: .9rem; }
+.contact-form #form-info { color: var(--muted); font-size: .9rem; }
 .contact-form .button { justify-self: start; margin: 0; border: 0; font: inherit; cursor: pointer; }
